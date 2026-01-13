@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interio.io – Interior Design Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* Header */
+header .main-header {
+    background: #1f1f1f;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo {
+    height: 55px;
+}
+
+.logo-area h1 {
+    color: #d4af37;
+    font-size: 26px;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 12px;
+    color: #ccc;
+    margin-top: -5px;
+}
+
+nav a {
+    margin-left: 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 15px 35px;
+    border: none;
+    background: #d4af37;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+/* About */
+.section {
+    padding: 80px;
+}
+
+.about {
+    display: flex;
+    gap: 40px;
+}
+
+.about img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Services */
+.services {
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+}
+
+.service-boxes {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.box {
+    background: #2b2b2b;
+    padding: 30px;
+    width: 30%;
+    border-radius: 10px;
+}
+
+.box h4 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+.contact input, textarea {
+    width: 40%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+
+.contact button {
+    padding: 12px 30px;
+    background: #d4af37;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <header class="main-header">
+    <div class="logo-area">
+        <img src="images/logo.png" class="logo">
+        <div>
+            <h1>Interio.io</h1>
+            <p class="tagline">Elevate Your Living</p>
+        </div>
+    </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Designing Spaces, Creating Stories</h2>
+        <p>Interio.io transforms your home and office into beautiful, functional, and inspiring spaces.</p>
+        <button>Book a Free Consultation</button>
+    </div>
+</section>
+
+<section class="section about">
+    <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed" alt="Interior">
+    <div class="about-text">
+        <h3>About Interio.io</h3>
+        <p>
+            We are a premium interior design studio delivering stylish and personalized spaces for homes,
+            offices, and commercial buildings. Our expert designers blend creativity with functionality.
+        </p>
+    </div>
+</section>
+
+<section class="section services">
+    <h3>Our Services</h3>
+    <div class="service-boxes">
+        <div class="box">
+            <h4>Home Interiors</h4>
+            <p>Luxury living rooms, modular kitchens, and bedroom designs.</p>
+        </div>
+        <div class="box">
+            <h4>Office Designs</h4>
+            <p>Modern and productive office spaces for businesses.</p>
+        </div>
+        <div class="box">
+            <h4>3D Visualization</h4>
+            <p>See your design before it is built with high-quality 3D renders.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact">
+    <h3>Contact Us</h3>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea rows="4" placeholder="Your Message"></textarea><br>
+    <button>Send Message</button>
+</section>
+
+<footer>
+    <p>© 2026 Interio.io | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
